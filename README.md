@@ -1,4 +1,4 @@
-# Bengaluru food map
+# Abhi's Food Picks
 
 A pastel map of my favourite places to eat in Bengaluru, with the Purple, Green and Yellow metro lines.
 
