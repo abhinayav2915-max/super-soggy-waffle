@@ -268,7 +268,8 @@ let W=0,H=0,v={x:0,y:0,k:.2},cat='all',all=true,sel=null,words=[],on=new Set,you
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 // ---- ratings. Abhi's are saved in my-places.json as {"rate": place, "stars": 1 to 5, "order": dish}.
 // Visitors' go to Abhi's private Google Form: FORM holds its address and the entry number of each question. null turns that off ----
-const FORM=null;
+// It only works on the website: the copy inside Claude cannot send anything out.
+const FORM=/\.github\.io$|^localhost$/.test(location.hostname)?{url:'https://docs.google.com/forms/d/e/1FAIpQLSdm2N901LGbyXKGEmfEgEWhDTbXuzND4aGHLn2haXowehFRVg/formResponse',place:'entry.1016015714',branch:'entry.837371796',name:'entry.1526231117',note:'entry.1932043017',stars:'entry.923838092'}:null;
 let RATE={},GAVE={};try{GAVE=JSON.parse(localStorage.getItem('food-map-gave'))||{}}catch{}
 const editing=()=>location.hash==='#edit';
 // ---- tags. Pure veg and budget hold for every branch; the others were checked for the main branch only ----
