@@ -14,5 +14,8 @@ If a new place has the same name as one already on the map, it is added as anoth
 
 - `index.html`: the map
 - `my-places.json`: the places I add
+- `preview.jpg`: the picture shown when the link is shared
+
+If the repository is renamed, update the two addresses near the top of `index.html` (`og:url` and `og:image`), or the picture will stop showing.
 
 Map data © OpenStreetMap contributors (ODbL). Ward shapes from DataMeet. Metro tracks from geohacker/namma-metro.
