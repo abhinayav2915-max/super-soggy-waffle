@@ -1,5 +1,6 @@
 [
   {"id":"saffron-banaswadi","name":"Saffron","type":"fine","area":"100 Feet Road, Banaswadi","lat":13.013,"lon":77.6477,"note":"Pure vegetarian Indian food.","must":true,"street":true,"tags":["veg"]},
   {"id":"rate:MTR","rate":"MTR","stars":5,"order":"Butter Masala Dosa"},
-  {"id":"rate:Truffles","rate":"Truffles","stars":5,"order":"American Cheese Burger, Cheese Rissole, Bulls eye pastry .... legit everything"}
+  {"id":"rate:Truffles","rate":"Truffles","stars":5,"order":"American Cheese Burger, Cheese Rissole, Bulls eye pastry .... legit everything"},
+  {"id":"rate:Rameshwaram Cafe","rate":"Rameshwaram Cafe","stars":5}
 ]
