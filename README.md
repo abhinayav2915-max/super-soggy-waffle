@@ -14,6 +14,10 @@ If a new place has the same name as one already on the map, it is added as anoth
 
 In the same edit mode, tap any pin, then **Rate it**. Choose 1 to 5 stars, add what to order if you like, and tap **Save for everyone**. A rating covers every branch of that place.
 
+## Instant saving
+
+Tap **Set up instant saving** in edit mode and follow the steps once. After that, this browser saves every change straight away and opens the map in edit mode by itself. Add `#view` to the address to see what visitors see. The GitHub key stays in that browser and is never stored in this repository.
+
 ## Visitor ratings
 
 Visitors can tap **Rate it** on any place. Their ratings go to a private Google Form, not to this repository, and are not shown on the map. To turn this off, set `FORM` to `null` in `index.html`.
