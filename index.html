@@ -108,7 +108,7 @@ const SPOTS=[
 ['Magnolia Bakery','dessert','12th Main, Indiranagar',12.97008,77.64081,'e'],
 ['Corner House','dessert','Residency Road',12.97367,77.60932,'e',0,''],
 ['Dutch Corner','dessert','20th Main, Koramangala',12.93635,77.61595,'s',0,'Dutch Cookie on your list.'],
-['Ovenly','dessert','Church Street',12.97487,77.60653,'s',1,'On your dessert and must-try lists.'],
+['Ovenly','dessert','Church Street, near MG Road metro',12.97487,77.60653,'s',1,'On your dessert and must-try lists.'],
 ['Lafa8','dessert','1st Cross, Koramangala',12.93315,77.62138,'s',0,'Lafayette on your list.'],
 ['Eleven Bakehouse','dessert','Orion Mall, Rajajinagar',13.01154,77.55536,'e'],
 ['FreshCrumb','dessert','6th Main, Indiranagar',12.974,77.645,'s'],
@@ -266,7 +266,7 @@ const BASE=SPOTS.length,KEY='food-map-draft';let file=[],mine=[],changing=null;
 const good=o=>o&&typeof o.name==='string'&&o.name.trim()&&CATS[o.type]&&o.type!=='must'&&o.lat>12.5&&o.lat<13.5&&o.lon>77.1&&o.lon<78.1;
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),text=()=>'[\n'+mine.map(o=>'  '+JSON.stringify(o)).join(',\n')+'\n]\n';
 const editing=()=>location.hash==='#edit';
-const apply=()=>{pick(null);SPOTS.length=BASE;for(const o of mine.filter(good)){const twin=SPOTS.find(s=>s.n.toLowerCase()===o.name.trim().toLowerCase());SPOTS.push({i:SPOTS.length,n:twin?twin.n:o.name.trim(),c:o.type,d:twin?twin.d:o.type,a:String(o.area||'Bengaluru'),lat:+o.lat,lon:+o.lon,p:'e',m:o.must?1:0,t:String(o.note||''),extra:twin?1:0,x:(o.lon-77.6)*Math.cos(12.97*Math.PI/180)*11132,y:(12.97-o.lat)*11057.4})}
+const apply=()=>{pick(null);SPOTS.length=BASE;for(const o of mine.filter(good)){const twin=SPOTS.find(s=>s.n.toLowerCase()===o.name.trim().toLowerCase());SPOTS.push({i:SPOTS.length,n:twin?twin.n:o.name.trim(),c:o.type,d:twin?twin.d:o.type,a:String(o.area||'Bengaluru'),lat:+o.lat,lon:+o.lon,p:o.street?'s':'e',m:o.must?1:0,t:String(o.note||''),extra:twin?1:0,x:(o.lon-77.6)*Math.cos(12.97*Math.PI/180)*11132,y:(12.97-o.lat)*11057.4})}
   renderList();lbl();draw();
   $('edit').hidden=!editing();$('save').hidden=same(mine,file);
   $('state').textContent=same(mine,file)?'Edit mode. Add places as you try them.':'Your changes are only on this device until you save them for everyone.';
