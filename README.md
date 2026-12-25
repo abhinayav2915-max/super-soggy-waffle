@@ -10,10 +10,14 @@ A pastel map of my favourite places to eat in Bengaluru, with the Purple, Green 
 
 If a new place has the same name as one already on the map, it is added as another branch.
 
+## Rate a place
+
+In the same edit mode, tap any pin, then **Rate it**. Choose 1 to 5 stars, add what to order if you like, and tap **Save for everyone**. A rating covers every branch of that place.
+
 ## Files
 
 - `index.html`: the map
-- `my-places.json`: the places I add
+- `my-places.json`: the places I add and my ratings
 - `preview.jpg`: the picture shown when the link is shared
 
 If the repository is renamed, update the two addresses near the top of `index.html` (`og:url` and `og:image`), or the picture will stop showing.
